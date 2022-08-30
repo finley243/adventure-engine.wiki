@@ -5,9 +5,13 @@ All objects have the following attributes:
 * name
 * description (optional)
 * script (multiple, optional)
+* action (multiple, optional)
 
 # Object Types
-## Exit
+## Basic
+No additional attributes
+
+## Door
 * link
 * key (multiple, optional)
 
@@ -16,23 +20,20 @@ All objects have the following attributes:
 * floorName
 * links
 
-## Cover
-* direction
-
 ## Item
 * item
+
+## Cover
+No additional attributes
 
 ## Chair
 No additional attributes
 
-## Sign
-* lines
+## Bed
+No additional attributes
 
 ## Container
 * lootTable
 
 ## Vending Machine
 * items
-
-## Custom
-* action (multiple)
