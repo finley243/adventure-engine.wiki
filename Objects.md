@@ -7,33 +7,16 @@ All objects have the following attributes:
 * script (multiple, optional)
 * action (multiple, optional)
 
-# Object Types
-## Basic
-No additional attributes
+# Object Components
+## Inventory
+Adds an inventory to the object that can store items. The initial contents of the inventory can be specified, and actors can add and remove items from it.
 
-## Door
-* link
-* key (multiple, optional)
+## Link
+Creates a link to another object, connecting the areas in which the two objects are located. This can be used to allow conditional visibility and/or movement between the two areas.
+Currently, visibility through links is not implemented.
 
-## Elevator
-* floorNumber
-* floorName
-* links
+## Usable
+Allows an actor to enter a "using" state on the object, which can expose specified actions and/or set several parameters regarding actor visibility/reachability (for example, a usable component could be used to allow an actor to take cover behind an object, blocking attacks from a distance).
 
-## Item
-* item
-
-## Cover
-No additional attributes
-
-## Chair
-No additional attributes
-
-## Bed
-No additional attributes
-
-## Container
-* lootTable
-
-## Vending Machine
-* items
+## Network
+WIP
