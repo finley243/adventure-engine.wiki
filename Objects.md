@@ -1,11 +1,12 @@
 Objects are anything static (i.e. not actors) that can be interacted with in the game world.
 
 # Object Instances
-All object instances have the following attributes:
+Object instances are loaded in areas. All object instances have the following attributes:
 * id
 * template
-* startDisabled
-* startHidden
+* start disabled
+* start hidden
+* component parameters
 
 # Object Templates
 All object templates have the following attributes:
@@ -13,6 +14,7 @@ All object templates have the following attributes:
 * description (optional)
 * script (multiple, optional)
 * action (multiple, optional)
+* local vars
 
 # Object Components
 ## Inventory
