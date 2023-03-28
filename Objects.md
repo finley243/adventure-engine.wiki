@@ -1,8 +1,13 @@
 Objects are anything static (i.e. not actors) that can be interacted with in the game world.
 
-All objects have the following attributes:
+# Object Instances
+All object instances have the following attributes:
 * id
-* name
+* template
+
+# Object Templates
+All object templates have the following attributes:
+* id
 * description (optional)
 * script (multiple, optional)
 * action (multiple, optional)
