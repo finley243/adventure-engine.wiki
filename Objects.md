@@ -4,6 +4,8 @@ Objects are anything static (i.e. not actors) that can be interacted with in the
 All object instances have the following attributes:
 * id
 * template
+* startDisabled
+* startHidden
 
 # Object Templates
 All object templates have the following attributes:
