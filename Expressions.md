@@ -1,4 +1,4 @@
-# Variable Types
+# Expression Types
 ## stat
 
 ## global
