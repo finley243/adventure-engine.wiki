@@ -1,4 +1,6 @@
 # Expression Types
+## constant
+
 ## stat
 
 ## global
@@ -13,4 +15,10 @@
 
 ## randomStringFromSet
 
-## literal
+## buildStringSet
+
+## size
+
+## round
+
+## conditional
