@@ -15,7 +15,9 @@ A constant/literal value. Data type will be inferred from the provided value.
 
 For boolean, int, float, and string, the value can be specified in a single attribute "value" (i.e., `<expression value="3.5"/>`).
 
-Strings can additionally be specified as text content between tags (i.e., `<expression>string of words</expression>`). The latter method will always result in a string, even if the value of the string would otherwise be interpreted as a different data type (e.g., `"false"`, `"3"`, `"1.4"`).
+Boolean values can be specified as `"t"`/`"f"` or as `"true"`/`"false"` (ignoring case). Numerical values will be interpreted as floats if they contain a decimal point, and as integers if they do not. Any value that does not fit these conditions will be interpreted as a string.
+
+Strings can additionally be specified as text content between tags (i.e., `<expression>string of words</expression>`). The latter method will always result in a string, even if the value would otherwise be interpreted as a different data type (e.g., `"false"`, `"3"`, `"1.4"`).
 
 For string sets, the values can be specified as child tags as follows:
 
