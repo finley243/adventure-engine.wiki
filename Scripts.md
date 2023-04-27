@@ -1,9 +1,9 @@
 # Script Types
 ## external
 
-## addItem
-
 ## transferItem
+
+## sensoryEvent
 
 ## scene
 
@@ -24,6 +24,8 @@
 ## setGlobal
 
 ## modifyGlobal
+
+## iterator
 
 ## select
 
