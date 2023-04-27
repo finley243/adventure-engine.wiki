@@ -19,13 +19,12 @@ Strings can additionally be specified as text content between tags (i.e., `<expr
 
 For string sets, the values can be specified as child tags as follows:
 
-`<expression>
-
+```
+<expression>
     <value>string 1</value>
-
     <value>string 2</value>
-
-</expression>`
+</expression>
+```
 
 ## stat
 A value retrieved from a game object (Actor, WorldObject, Area, Item, etc.).
