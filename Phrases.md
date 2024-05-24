@@ -38,4 +38,4 @@ Conditional selectors allow you to switch segments of a phrase depending on one 
 
 The conditional selector is enclosed in `(` `)`, and each branch is separated by a `|`. Every branch must contain a condition (an AdventureScript expression enclosed in `[` `]`) before the phrase segment, except the final branch, which will act as a default "else" branch if no condition is specified. If the final branch does have a condition, and all conditions in the block are unmet, the block will simply be omitted from the generated phrase.
 
-Just like with the random selectors, the phrase segments within a conditional selector can contain any phrase features, including tags, random selectors, or other conditional selectors.
+Just like with random selectors, the phrase segments within a conditional selector can contain any phrase features, including tags, random selectors, or other conditional selectors.
