@@ -4,7 +4,12 @@ AdventureEngine is inherently designed for making text-based games, which means 
 Tags are the keystone feature of phrases. They allow the text generation system to dynamically replace sections of the phrase with contextual information. This includes nouns (physical things in the game world, such as actors or objects), verbs (which are conjugated to match the subject), and variables (which are simply replaced with a fixed text value). Tags are always specified in the form `$key`.
 
 ## Nouns
-These tags allow you to insert the name of an actor/object/item/etc. into a phrase by referencing its context key. For example, `$actor` is replaced with the name of the subject actor in an action phrase. If a particular noun is referenced more than once in a single round (even between multiple phrases), the name will only be used for the first occurrence, after which it will be replaced by a pronoun. The position of the noun tag relative to a verb is used to determine whether it is a subject or an object, which affects which pronouns will be selected (for example, "I" for a subject and "me" for an object).
+These tags allow you to insert the name of an actor/object/item/etc. into a phrase by referencing its context key. For example, `$actor` is replaced with the name of the subject actor in an action phrase. If a particular noun is referenced more than once in a single round (even between multiple phrases), the name will only be used for the first occurrence, after which it will be replaced by a pronoun. The position of the noun tag relative to a verb is used to determine whether it is a subject or an object, which affects which pronouns will be selected (for example, "I" for a subject and "me" for an object). If using the name instead of a pronoun, articles (i.e., "the", "a", "an") will be added unless the noun is marked as a proper noun (this is defined in the referenced object, not in the phrase itself).
+
+There are also several alternative types of noun tags for specific functions (in these examples, `key` is the context key of the noun, and can be replaced with any noun key):
+* `$key's`: Inserts a possessive form of the noun (e.g., "your" or "the guard's")
+* `$key_self`: Inserts a reflexive form of the noun's pronoun (e.g., "yourself" or "themselves")
+* `$key_name`: Inserts the base name of the noun, with no articles and no pronouns (e.g., "guard" instead of "the guard")
 
 ## Verbs
 Verbs take two forms: regular and irregular. Regular verbs have three conjugation types:
