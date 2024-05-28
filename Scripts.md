@@ -19,7 +19,7 @@ Almost all elements of a game can be referenced as "stat holders". AdventureScri
 1. **From context:** The script execution context often provides relevant stat holders. For example, a script executed by a custom action on a world object would be able to reference that object instance by using `parentObject`.
 2. **From reference ID:** Using a reference ID, you can access any instance of a specific type of game data (i.e., actors, items, objects, etc.). For example, an actor with the reference ID "factory_guard_1" could be referenced using `actor("factory_guard_1")`.
 
-## Stat Holders from Context
+## Context Types
 | Stat Holder Type | Description                               |
 | ---------------- | ----------------------------------------- |
 | subject          | Subject actor from context                |
@@ -29,7 +29,7 @@ Almost all elements of a game can be referenced as "stat holders". AdventureScri
 | parentItem       | Parent item instance from context         |
 | parentArea       | Parent area from context                  |
 
-## Stat Holders from Reference ID
+## Reference ID Types
 | Stat Holder Type | Description                               |
 | ---------------- | ----------------------------------------- |
 | actor(id)        | Any actor instance referenced by ID       |
