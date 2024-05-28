@@ -82,7 +82,7 @@ To access stats from this stat holder, you can then reference the variable as a 
 `var guardHealth = stat.(guardActor).hp;`
 
 ## Sub-holders
-Some stat holders have sub-holders, which are essentially references to related stat holders. For example, an item instance has a sub-holder called `template` that is a direct reference to the item's template.
+Some stat holders have sub-holders, which are essentially references to related stat holders. For example, an actor has a sub-holder called `area` that is a direct reference to the actor's current area.
 
 Any statement in which stat holder references are used allows the use of sub-holders. For example, the following statement would retrieve the value of the `price` stat from the template of an item instance with ID "sword_steel_4":
 
