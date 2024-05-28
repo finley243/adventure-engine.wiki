@@ -88,7 +88,7 @@ Any statement in which stat holder references are used allows the use of sub-hol
 
 `stat.item("sword_steel_4").template.price`
 
-Sub-holders can also have a local ID, in cases where there is more than one sub-holder of the same type on a given stat holder. For example, accessing the ID of the item that is equipped in the player's "hand_main" equip slot would be done like this:
+Sub-holders can also have a local ID in cases where there is more than one sub-holder of the same type on a given stat holder. For example, accessing the ID of the item that is equipped in the player's "hand_main" equip slot would be done like this:
 
 `stat.player.equipped_item("hand_main").id`
 
