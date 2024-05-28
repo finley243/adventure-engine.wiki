@@ -20,6 +20,33 @@ Almost all elements of a game can be referenced as "stat holders". AdventureScri
 2. **From reference ID:** Using a reference ID, you can access any instance of a specific type of game data (i.e., actors, items, objects, etc.). For example, an actor with the reference ID "factory_guard_1" could be referenced using `actor("factory_guard_1")`.
 3. **From expression:** If you have an expression (e.g., a variable, a function return, etc.) and its value is a stat holder, you can reference that stat holder directly.
 
+## Holder Types
+### From Context
+| Stat Holder Type | Description                               |
+| ---------------- | ----------------------------------------- |
+| subject          | Subject actor from context                |
+| target           | Target actor from context                 |
+| player           | Player actor                              |
+| parentObject     | Parent object from context                |
+| parentItem       | Parent item instance from context         |
+| parentArea       | Parent area from context                  |
+
+### From Reference ID
+| Stat Holder Type | Description                               |
+| ---------------- | ----------------------------------------- |
+| actor(id)        | Any actor instance referenced by ID       |
+| object(id)       | Any object instance referenced by ID      |
+| item(id)         | Any item instance referenced by ID        |
+| itemTemplate(id) | Any item template referenced by ID        |
+| area(id)         | Any area referenced by ID                 |
+| room(id)         | Any room referenced by ID                 |
+| scene(id)        | Any scene referenced by ID                |
+
+### From Expression
+To reference a stat holder from an expression (e.g., a variable referencing a stat holder), enclose the expression in parentheses. For example, if you have a variable `actorRef` referencing an actor, you can get the actor's HP like this:
+
+`stat.(actorRef).hp`
+
 ## Usage
 Stat holder references of any type are used in essentially the same ways. They can be used to retrieve a value from the stat holder, set a value on the stat holder, or retrieve a stat holder expression.
 
@@ -53,33 +80,6 @@ For example, a variable storing a reference to the actor with ID "factory_guard_
 To access stats from this stat holder, you can then reference the variable as a stat holder type like this:
 
 `var guardHealth = stat.(guardActor).hp;`
-
-## Holder Types
-### From Context
-| Stat Holder Type | Description                               |
-| ---------------- | ----------------------------------------- |
-| subject          | Subject actor from context                |
-| target           | Target actor from context                 |
-| player           | Player actor                              |
-| parentObject     | Parent object from context                |
-| parentItem       | Parent item instance from context         |
-| parentArea       | Parent area from context                  |
-
-### From Reference ID
-| Stat Holder Type | Description                               |
-| ---------------- | ----------------------------------------- |
-| actor(id)        | Any actor instance referenced by ID       |
-| object(id)       | Any object instance referenced by ID      |
-| item(id)         | Any item instance referenced by ID        |
-| itemTemplate(id) | Any item template referenced by ID        |
-| area(id)         | Any area referenced by ID                 |
-| room(id)         | Any room referenced by ID                 |
-| scene(id)        | Any scene referenced by ID                |
-
-### From Expression
-To reference a stat holder from an expression (e.g., a variable referencing a stat holder), enclose the expression in parentheses. For example, if you have a variable `actorRef` referencing an actor, you can get the actor's HP like this:
-
-`stat.(actorRef).hp`
 
 ## Sub-holders
 Some stat holders have sub-holders, which are essentially references to related stat holders. For example, an item instance has a sub-holder called `template` that is a direct reference to the item's template.
