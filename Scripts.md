@@ -1,4 +1,4 @@
-AdventureEngine has a custom language called **AdventureScript** that can be used to implement custom functionality (such as actions and complex conditions) without needing to modify the engine itself.
+AdventureEngine has a custom language called **AdventureScript** that can be used to implement custom functionality, such as custom actions and complex conditions.
 
 The following is an example of a function written in AdventureScript, which takes an equip slot as a parameter and causes the current subject actor (part of the script execution context) to drop any item they have equipped in that slot.
 
