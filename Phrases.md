@@ -12,7 +12,7 @@ There are also several alternative types of noun tags for specific functions (in
 * `$key_name`: Inserts the base name of the noun, with no articles and no pronouns (e.g., "guard" instead of "the guard")
 
 ## Verbs
-Verbs take two forms: regular and irregular. Regular verbs have three conjugation types:
+Verbs take two forms: regular and irregular. Regular verbs have three tag types that are added at the end of the verb:
 * `$s`: For verbs such as `fall$s`, which will be conjugated as either "(it) falls" or "(you) fall"
 * `$es`: For verbs such as `touch$es`, which will be conjugated as either "(it) touches (something)" or "(you) touch (something)"
 * `$ies`: For verbs such as `modif$ies`, which will be conjugated as either "(it) modifies (something)" or "(you) modify (something)"
