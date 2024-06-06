@@ -1,16 +1,91 @@
 AdventureEngine has a custom language called **AdventureScript** that can be used to implement new functionality, such as custom actions and complex conditions.
 
-# Code Samples
-The following is an example of a function written in AdventureScript, which takes an equip slot as a parameter and causes the current subject actor (part of the script execution context) to drop any item they have equipped in that slot.
-
+# Code Example
 ```
-func drop_equipped_specified_slot(equippedSlot) {
-	if (stat.subject.("has_equipped_" + equippedSlot)) {
-		var dropAreaID = stat.subject.area.id;
-		var equippedItemID = stat.subject.equipped_item(equippedSlot).id;
-		transferItem(transferType = "instance", from = stat.subject.inventory, to = stat.area(dropAreaID).inventory, item = equippedItemID);
-		sensoryEvent(phrase = "forceDrop", area = stat.subject.area.id);
+// Single line comment
+
+/*
+Multi-line
+comment
+*/
+
+// Function with no return value and no parameters
+func math_examples() {
+	// Defining variables
+	// Integer
+	var x = 15;
+	// Float
+	var y = 3.14f;
+	// Boolean
+	var is_enabled = true;
+	// Strings
+	var test_string = "A valid string literal";
+	var other_string = 'Also a valid string literal';
+	
+	// Setting a variable that is already defined in the scope
+	x = 10;
+
+	// Modifying a variable
+	x += 2;
+
+	// If-else statements
+	if (x > 10) {
+		// Log a string message to the debug log
+		log("Variable x is greater than 10!");
+	} else if (x == 10) {
+		log("Variable x is equal to 10!");
+	} else {
+		log("Variable x is less than 10!");
 	}
+
+	// Defining sets
+	var primes = set(2, 3, 5, 7, 11);
+
+	// Defining lists
+	var fruits_ordered = list("apple", "banana", "cherry");
+
+	// Set/list functions
+	add(primes, 13);
+	remove(fruits_ordered, "banana");
+	var fruits_has_cherry = contains(fruits_ordered, "cherry");
+	var primes_size = size(primes);
+	clear(fruits_ordered);
+
+	// List index accessors
+	var names = list("bob", "george", "fred", "charles");
+	var name_first = names[0];
+	names[2] = "andrew";
+
+	// Lists/sets can contain multiple data types
+	var random_set = set(3, "blue", 6.2f, list("orange", 87));
+
+	// For loops (iterate over elements in a set or list)
+	for (name_current : names) {
+		if (name_current == "bob") {
+			// Skip to the next iteration of the loop
+			continue;
+		}
+		log(name_current);
+		if (name_current == "george") {
+			// Stop iterating
+			break;
+		}
+	}
+
+	// Throw an error with the given message string, which will abort the script and log a stack trace to the debug log
+	error("Example function error");
+}
+
+// Function with integer return value and one parameter "x"
+func int numeric_value(x) {
+	// Code here ...
+	return 10;
+}
+
+// Function that can return any type of value, with one required parameter "message" and one optional parameter "is_modified" (with default value "false")
+func any some_value(message, is_modified = false) {
+	// Code here ...
+	return "example string";
 }
 ```
 
