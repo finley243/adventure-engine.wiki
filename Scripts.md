@@ -4,10 +4,8 @@ AdventureEngine has a custom language called **AdventureScript** that can be use
 ```
 // Single line comment
 
-/*
-Multi-line
-comment
-*/
+/* Multi-line
+   comment */
 
 // Function with no return value and no parameters
 func math_examples() {
